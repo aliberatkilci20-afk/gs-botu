@@ -36,7 +36,7 @@ async def taraftar(update: Update, context):
 async def sampiyon(update: Update, context):
     await update.message.reply_text("ŞAMPİYON GALATASARAY! 💛❤🦁")
 # Botu başlatma
-TOKEN = "7564901945:AAE10LAcUBQNVeX0Qvr6C37mNlLqenqLccw"  # kendi bot tokenini buraya yapıştır
+TOKEN = "tokeninizi buraya yazın"  # kendi bot tokenini buraya yapıştır
 app = ApplicationBuilder().token(TOKEN).build()
 app.add_handler(CommandHandler("start", start))
 app.add_handler(CommandHandler("yardim", yardim))
